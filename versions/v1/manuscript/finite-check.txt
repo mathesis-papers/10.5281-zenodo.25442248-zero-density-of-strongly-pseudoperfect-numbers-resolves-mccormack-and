@@ -1,0 +1,4 @@
+Complementary-orbit test: 221 integers in [1, 4096]; first 12 terms match McCormack and Zelinsky.
+OEIS A334405: all terms through 4096 agree.
+Prime-code and complementary-orbit tests agree on 1498 pairs (m <= 64, q <= 97, q prime, q not dividing m), with 52 positive cases.
+Shifted sums agree for 78882 triples (m <= 32, prime q <= 31 not dividing m, 1 <= t <= mq+1).

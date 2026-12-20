@@ -1,0 +1,23 @@
+{
+  "id": "mccormack-zelinsky-2023-question-43",
+  "revision": 1,
+  "problem_ids": [
+    "mccormack-zelinsky-2023-question-43"
+  ],
+  "topic": "The natural density of strongly pseudoperfect numbers",
+  "title": "Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer McCormack and Zelinsky’s Question 43 (arXiv:2312.11661v4, §4, p. 18) negatively by counting possible largest prime factors of strongly pseudoperfect numbers. We obtain a logarithmic saving over the trivial count and prove the same bound for the divisor sums in a density assertion of Benkoski and Erdős, uniformly in the shift.",
+  "summary": "The count up to x is O(x/((log x)^δ √(log log x))), where z = 1/log 2 and δ = 1 − z + z log z. This bound also holds uniformly in positive integers t for the count of n ≤ x with n − t a sum of distinct divisors of n. Lean covers the strongly pseudoperfect density-zero limit.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783"
+}

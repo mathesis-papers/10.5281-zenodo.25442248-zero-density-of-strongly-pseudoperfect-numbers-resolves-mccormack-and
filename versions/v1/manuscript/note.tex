@@ -1,0 +1,220 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question},
+pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Natural density; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer McCormack and Zelinsky's Question~43
+(arXiv:2312.11661v4, \S4, p.~18) negatively by counting possible largest
+prime factors of strongly pseudoperfect numbers. We obtain a logarithmic
+saving over the trivial count and prove the same bound for the divisor
+sums in a density assertion of Benkoski and Erd\H os, uniformly in the shift.
+\end{abstract}
+
+\section{Two divisor sums}
+Let $D(n)$ be the positive divisors of a positive integer $n$. Write
+$SP$ for the set of $n$ admitting a subset $S\subseteq D(n)$ with
+\[
+ \sum_{d\in S}d=2n,\qquad d\in S\ \Longleftrightarrow\ n/d\in S
+ \quad(d\mid n).
+\]
+McCormack and Zelinsky predict density zero on p.~17 of~\cite{mz}
+and ask on p.~18 whether $SP$ has positive natural density.
+We prove their prediction for the full class above, as defined by Wang
+and Zelinsky~\cite[pp.~3, 16, Question~22]{wz}. This covers also the
+reading of~\cite[pp.~5, 15]{mz} that requires ordinary pseudoperfectness
+(a sum of distinct proper divisors equal to $n$). We require neither
+that extra condition nor $n\in S$.
+
+For each integer $t\ge1$ let $R_t$ consist of the positive integers $n$
+for which $n-t$ is a sum of distinct elements of $D(n)$, allowing
+the empty sum. For a set $F$ of positive integers put
+$F(x)=\#(F\cap[1,x])$. All logarithms are natural. Set
+\[
+ z=1/\log 2,\qquad \delta=1-z+z\log z=0.08607\ldots .
+\]
+Here $\delta>0$ since $1-u+u\log u$ increases from zero for $u>1$.
+
+\begin{theorem}\label{main}
+As $x\to\infty$ through real values,
+\[
+ SP(x)+\sup_{t\ge1} R_t(x)
+ \ll \frac{x}{(\log x)^\delta\sqrt{\log\log x}} .
+\]
+\end{theorem}
+
+Benkoski and Erd\H os~\cite[p.~622, final paragraph]{be} stated without
+proof that each fixed $R_t$ has density zero. This already implies the
+qualitative prediction. Indeed, if a witness $S$ contains $t\le T$, then
+$2n\in R_t$ by removing $t$. Otherwise complementary symmetry gives
+$2=\sum_{d\in S}1/d$ with every $d>T$. For an integer $T\ge1$ this yields
+\[
+ SP(x)\le\sum_{t=1}^T R_t(2x)
+ +\frac12\sum_{T<d\le x}\frac{\lfloor x/d\rfloor}{d}
+ \le\sum_{t=1}^T R_t(2x)+\frac{x}{2T}.
+\]
+Divide by $x$ and let first $x$, then $T$, tend to infinity.
+We count $SP$ directly to avoid the loss from summing over shifts.
+
+\section{Counting prime extensions}
+Put $\tau(m)=\#D(m)$. McCormack and Zelinsky
+\cite[Proposition~37, p.~17]{mz} exclude primes $q>\sum_{d\mid m}d$
+from $mq\in SP$. We need the number of possible primes. Erd\H os
+\cite[Theorem~2, (41)--(47)]{erdos} used the largest prime and signed
+divisor sums to study collisions between subset sums. Here the divisor
+sums determine the prime exactly.
+
+\begin{lemma}\label{fiber}
+For $m\ge1$ and $F=SP$ or any one $F=R_t$, at most $4^{\tau(m)}$ primes
+$q\nmid m$ satisfy $mq\in F$. For $SP$ the bound is $2^{\tau(m)}$.
+\end{lemma}
+\begin{proof}
+The divisors of $mq$ split into $D(m)$ and $qD(m)$. In the first
+problem a witness selects a nonempty $U\subseteq D(m)$ and precisely
+the partners $qm/d$ for $d\in U$. Hence
+\[
+ q\left(2m-\sum_{d\in U}m/d\right)=\sum_{d\in U}d>0 .
+\]
+In the second problem a representation selects $U$ and $qV$ for two
+independent subsets of $D(m)$, so
+\[
+ q\left(m-\sum_{d\in V}d\right)=t+\sum_{d\in U}d>0 .
+\]
+Each choice allows at most one prime. Positivity in the second identity
+explains the restriction $t>0$.
+\end{proof}
+
+Write $\Omega(m)$ for the number of prime factors with multiplicity and
+$P(m)$ for the largest prime factor, with $\Omega(1)=0$, $P(1)=1$.
+We use $\pi(u)\ll u/\log u$ for the prime count and
+$\sum_{p\le u}1/p=\log\log u+O(1)$
+\cite[Theorem~3.2 and Proposition~5.1]{axler}.
+
+\begin{lemma}\label{moment}
+For sufficiently large real $H$, set $s=1-1/H$. Uniformly in integers
+$k\ge0$,
+\[
+ \sum_{\substack{P(m)\le e^{2H}\\ \Omega(m)=k}}m^{-s}
+ \ll \frac{z^{-k}H^z}{\sqrt{\log H}} .
+\]
+\end{lemma}
+\begin{proof}
+The sum is the coefficient of $w^k$ in
+$G(w)=\prod_{p\le e^{2H}}(1-wp^{-s})^{-1}$.
+On $|w|=z$ all local ratios have modulus at most $z2^{-s}$,
+bounded away from one since $z<2$. For $s\ge3/4$ the terms of degree
+at least two in the logarithmic expansion contribute
+$O(\sum_p p^{-3/2})=O(1)$. Also
+\[
+ \sum_{p\le e^{2H}}(p^{-s}-p^{-1})
+ \ll H^{-1}\sum_{p\le e^{2H}}\frac{\log p}{p}\ll1 .
+\]
+Indeed $e^v-1\ll v$ for $0\le v\le2$, and each interval
+$(2^j,2^{j+1}]$ contributes $O(1)$ to the last prime sum by the bound
+on $\pi$. Thus $\sum_{p\le e^{2H}}p^{-s}=\log H+O(1)$ and
+\[
+ |G(ze^{i\theta})|\ll H^{z\cos\theta}
+ \le H^z\exp(-2z\theta^2\log H/\pi^2)\qquad(|\theta|\le\pi).
+\]
+Integrating this bound over $[-\pi,\pi]$ gives $O(H^z/\sqrt{\log H})$.
+Cauchy's coefficient formula supplies the factor $z^{-k}/(2\pi)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Fix either choice of $F$ in Lemma~\ref{fiber}. Put $L=\log x$.
+Discard $n\le\sqrt{x}$ and also all $n$ with $P(n)\le e^{\sqrt L}$.
+Weighting the latter by $(x/n)^{1-1/\sqrt L}$ bounds their count by
+\[
+ x e^{-\sqrt L}\prod_{p\le e^{\sqrt L}}
+ (1-p^{-1+1/\sqrt L})^{-1}\ll x e^{-\sqrt L}\sqrt L .
+\]
+The product estimate follows from the calculation for $G$ with $H=\sqrt L$
+and $w=1$, enlarging the prime range. Multiples of $q^2$ for any prime
+$q>e^{\sqrt L}$ contribute $\ll x e^{-\sqrt L}$ by summing $x/q^2$.
+
+Write the remaining integers as $n=mq$ with $q=P(n)$, $q\nmid m$.
+Group them by $H<\log q\le2H$ for $H=L/2^j$, $j=1,2,\ldots$,
+stopping after the first $H\le\sqrt L$. Then $H>\sqrt L/2$ and
+\[
+ m\le xe^{-H},\qquad m>\sqrt{x}\,e^{-2H},\qquad P(m)\le e^{2H}.
+\]
+If $\tau(m)\le H/4$, Lemma~\ref{fiber} bounds the count in this group
+by $xe^{-H}4^{H/4}\le xe^{-H/2}$.
+
+Otherwise $2^{\Omega(m)}\ge\tau(m)>H/4$, since $a+1\le2^a$ for each
+prime exponent $a$. Hence $\Omega(m)>K=z\log(H/4)$. For each $m$
+there are at most $\pi(x/m)\ll x/(mH)$ primes. Using
+$m^{-1}=m^{-s}m^{-1/H}\le m^{-s}e^{2-L/(2H)}$ with $s=1-1/H$ and
+Lemma~\ref{moment}, the remaining count in the group is
+\[
+ \ll \frac{x}{H}e^{-L/(2H)}
+ \frac{H^z}{\sqrt{\log H}}\sum_{k>K} z^{-k}
+ \ll \frac{x e^{-L/(2H)}}{H^\delta\sqrt{\log H}},
+\]
+since $z^{-K}=(H/4)^{-z\log z}$. Now $\log H\asymp\log L$ and
+$\sum_{j\ge1}2^{j\delta}e^{-2^{j-1}}$ converges. Summation gives
+the asserted bound, as the discarded terms are smaller in total.
+Every constant is independent of $t$.
+\end{proof}
+
+\paragraph{Consequences.}
+This answers Question~43 (Question~44 in v1) and Wang and Zelinsky's
+Question~22 negatively. For every fixed positive integer $a$, at most
+$SP(ax)=o(x)$ integers $1\le r\le x$ have $ar\in SP$. Thus almost every
+multiple of $a$ lies outside $SP$, strengthening the observation after
+Proposition~36 of~\cite{mz}. This concerns ordinary density. The relative
+densities in Questions~44 and~45 of v4 use a different denominator.
+
+\paragraph{Lean.}
+The theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783}{\texttt{StrongPseudoperfectDensity.result}}
+proves $SP(X)/X\to0$ along natural $X$.
+The quantitative estimates and the assertion about shifts are proved here
+in writing.
+
+\begin{thebibliography}{9}
+\bibitem{be} S. J. Benkoski and P. Erd\H os,
+\href{https://old.renyi.hu/~p_erdos/1974-24.pdf}{On weird and pseudoperfect numbers},
+\emph{Math. Comp.} \textbf{28} (1974), 617--623.
+\href{https://doi.org/10.1090/S0025-5718-1974-0347726-9}{doi:10.1090/S0025-5718-1974-0347726-9}.
+
+\bibitem{erdos} P. Erd\H os,
+\href{https://old.renyi.hu/~p_erdos/1970-21.pdf}{Some extremal problems in combinatorial number theory},
+in \emph{Mathematical Essays Dedicated to A. J. Macintyre},
+Ohio University Press, 1970, pp.~123--133.
+
+\bibitem{mz} T. McCormack and J. Zelinsky,
+\emph{Weighted Versions of the Arithmetic-Mean-Geometric Mean Inequality
+and Zaremba's Function}, arXiv:2312.11661
+(\href{https://arxiv.org/abs/2312.11661v4}{v4}, 2026;
+\href{https://arxiv.org/abs/2312.11661v1}{v1}, 2023).
+
+\bibitem{wz} A. Wang and J. Zelinsky,
+\emph{Strongly Pseudoperfect Numbers},
+\href{https://arxiv.org/abs/2609.36068v3}{arXiv:2609.36068v3}, 2026.
+
+\bibitem{axler} C. Axler,
+\emph{New estimates for some functions defined over primes},
+\href{https://arxiv.org/abs/1703.08032v2}{arXiv:1703.08032v2}, 2017.
+\end{thebibliography}
+
+\noindent Licensed under the
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons
+Attribution 4.0 International license (CC BY 4.0)}.
+\end{document}

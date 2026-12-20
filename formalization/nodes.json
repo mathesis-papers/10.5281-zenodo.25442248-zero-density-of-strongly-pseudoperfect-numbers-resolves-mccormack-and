@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mccormack-zelinsky-2023-question-43:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783"
+      },
+      "lineage": "collected:mccormack-zelinsky-2023-question-43:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mccormack-zelinsky-2023-question-43",
+      "scope": "in_scope",
+      "statement": "As $x\\to\\infty$ through real values,\n\\[\n SP(x)+\\sup_{t\\ge1} R_t(x)\n \\ll \\frac{x}{(\\log x)^\\delta\\sqrt{\\log\\log x}} .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mccormack-zelinsky-2023-question-43"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mccormack-zelinsky-2023-question-43:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783"
+      },
+      "lineage": "collected:mccormack-zelinsky-2023-question-43:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mccormack-zelinsky-2023-question-43",
+      "scope": "in_scope",
+      "statement": "For $m\\ge1$ and $F=SP$ or any one $F=R_t$, at most $4^{\\tau(m)}$ primes\n$q\\nmid m$ satisfy $mq\\in F$. For $SP$ the bound is $2^{\\tau(m)}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mccormack-zelinsky-2023-question-43"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mccormack-zelinsky-2023-question-43:1:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783"
+      },
+      "lineage": "collected:mccormack-zelinsky-2023-question-43:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mccormack-zelinsky-2023-question-43",
+      "scope": "in_scope",
+      "statement": "For sufficiently large real $H$, set $s=1-1/H$. Uniformly in integers\n$k\\ge0$,\n\\[\n \\sum_{\\substack{P(m)\\le e^{2H}\\\\ \\Omega(m)=k}}m^{-s}\n \\ll \\frac{z^{-k}H^z}{\\sqrt{\\log H}} .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mccormack-zelinsky-2023-question-43"
+    }
+  ]
+}

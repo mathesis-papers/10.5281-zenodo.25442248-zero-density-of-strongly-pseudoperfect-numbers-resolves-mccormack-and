@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70440,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "24ddb9be5fa57b2bf99fa51149148a98174c61a6962735c0cedd10e32e18424a",
+      "sha256": "24ddb9be5fa57b2bf99fa51149148a98174c61a6962735c0cedd10e32e18424a"
+    },
+    "source": {
+      "bytes": 7961,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "8ba8d7d03d3c129d0fa3418a9f1838c12570e531b074792c7862bfa3a4e5ce04",
+      "sha256": "8ba8d7d03d3c129d0fa3418a9f1838c12570e531b074792c7862bfa3a4e5ce04"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer McCormack and Zelinsky’s Question 43 (arXiv:2312.11661v4, §4, p. 18) negatively by counting possible largest prime factors of strongly pseudoperfect numbers. We obtain a logarithmic saving over the trivial count and prove the same bound for the divisor sums in a density assertion of Benkoski and Erdős, uniformly in the shift.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/Arith/Abundancy/StrongPseudoperfectDensity.lean#L783"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70440,
+      "sha256": "24ddb9be5fa57b2bf99fa51149148a98174c61a6962735c0cedd10e32e18424a",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-43/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T07:19:53.135615436Z",
+    "record": "mccormack-zelinsky-2023-question-43",
+    "repository_name": "10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and",
+    "source": {
+      "bytes": 7961,
+      "sha256": "8ba8d7d03d3c129d0fa3418a9f1838c12570e531b074792c7862bfa3a4e5ce04",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-43/files/source?version=1"
+    },
+    "title": "Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T07:19:53.135615436Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "mccormack-zelinsky-2023-question-43"
+  }
+}
