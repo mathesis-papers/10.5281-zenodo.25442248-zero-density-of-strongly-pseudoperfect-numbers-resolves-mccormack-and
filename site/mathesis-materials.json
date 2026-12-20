@@ -1,6 +1,9 @@
 {
-  "doi": null,
-  "reading": {},
+  "doi": "10.5281/zenodo.25442249",
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/",

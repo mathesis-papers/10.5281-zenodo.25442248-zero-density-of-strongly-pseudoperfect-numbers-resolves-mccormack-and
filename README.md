@@ -5,13 +5,15 @@
 We answer McCormack and Zelinsky’s Question 43 (arXiv:2312.11661v4, §4, p. 18) negatively by counting possible largest prime factors of strongly pseudoperfect numbers. We obtain a logarithmic saving over the trivial count and prove the same bound for the divisor sums in a density assertion of Benkoski and Erdős, uniformly in the shift.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25442249](https://doi.org/10.5281/zenodo.25442249)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25442248](https://doi.org/10.5281/zenodo.25442248)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [mccormack-zelinsky-2023-question-43](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-43?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-43?version=1
+Haobo Ma, Wenlin Zhang (2026). Zero density of strongly pseudoperfect numbers resolves McCormack and Zelinsky's question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25442249
 
 ## Statement progress
 
